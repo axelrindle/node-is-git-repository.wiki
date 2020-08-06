@@ -1,4 +1,3 @@
-## API
 ## `function isGitRepository(cwd: string | null) => Promise<Error | null>`
 
 Asynchronously tests whether the given directory is a valid git repository.
