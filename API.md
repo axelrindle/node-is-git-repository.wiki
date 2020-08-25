@@ -12,7 +12,7 @@ Asynchronously tests whether the given directory is a valid git repository.
 
 Returns a Promise that resolves with `null` if the given directory is a valid git repository, with an `Error` otherwise.
 
-## `function isGitRepository(cwd: string) => Error | null`
+## `function isGitRepository(cwd: string | null) => Error | null`
 
 Synchronous version.
 
